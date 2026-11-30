@@ -134,9 +134,8 @@ public class MockItemComponentTypesBridge implements ItemComponentTypesBridge {
     @Override public PotionContents.Builder potionContents() { return null; }
     @Override public BundleContents.Builder bundleContents() { return null; }
     @Override public SuspiciousStewEffects.Builder suspiciousStewEffects() { return null; }
-    @Override public MapItemColor.Builder mapItemColor() { return null; }
     @Override public MapDecorations.Builder mapDecorations() { return null; }
-    @Override public MapDecorations.DecorationEntry decorationEntry(org.bukkit.map.MapCursor.Type type, double x, double y, float rot) { return null; }
+    @Override public MapDecorations.DecorationEntry mapDecorationEntry(org.bukkit.map.MapCursor.Type type, double x, double y, float rot) { return null; }
     @Override public SeededContainerLoot.Builder seededContainerLoot(Key lootTable) { return null; }
     @Override public WrittenBookContent.Builder writtenBookContent(io.papermc.paper.text.Filtered<String> title, String author) { return null; }
     @Override public WritableBookContent.Builder writeableBookContent() { return null; }
@@ -152,13 +151,13 @@ public class MockItemComponentTypesBridge implements ItemComponentTypesBridge {
     @Override public ItemContainerContents.Builder itemContainerContents() { return null; }
     @Override public JukeboxPlayable.Builder jukeboxPlayable(org.bukkit.JukeboxSong song) { return null; }
     @Override public Tool.Builder tool() { return null; }
-    @Override public Tool.Rule rule(io.papermc.paper.registry.set.RegistryKeySet<org.bukkit.block.BlockType> blocks, Float speed, net.kyori.adventure.util.TriState correctForDrops) { return null; }
+    @Override public Tool.Rule toolRule(io.papermc.paper.registry.set.RegistryKeySet<org.bukkit.block.BlockType> blocks, Float speed, net.kyori.adventure.util.TriState correctForDrops) { return null; }
     @Override public ItemAdventurePredicate.Builder itemAdventurePredicate() { return null; }
     @Override public CustomModelData.Builder customModelData() { return null; }
     @Override public MapId mapId(int id) { return null; }
     @Override public UseRemainder useRemainder(ItemStack remainder) { return null; }
     @Override public UseCooldown.Builder useCooldown(float seconds) { return null; }
-    @Override public DamageResistant damageResistant(io.papermc.paper.registry.tag.TagKey<org.bukkit.damage.DamageType> damageType) { return null; }
+    @Override public DamageResistant damageResistant(io.papermc.paper.registry.set.RegistryKeySet<org.bukkit.damage.DamageType> damageType) { return null; }
     @Override public Enchantable enchantable(int value) { return null; }
     @Override public Repairable repairable(io.papermc.paper.registry.set.RegistryKeySet<org.bukkit.inventory.ItemType> items) { return null; }
     @Override public Equippable.Builder equippable(org.bukkit.inventory.EquipmentSlot slot) { return null; }
@@ -173,4 +172,8 @@ public class MockItemComponentTypesBridge implements ItemComponentTypesBridge {
     @Override public AttackRange.Builder attackRange() { return null; }
     @Override public SwingAnimation.Builder swingAnimation() { return null; }
     @Override public KineticWeapon.Condition kineticWeaponCondition(int maxDurationTicks, float damageMultiplier, float forwardMovement) { return null; }
+    @Override public SulfurCubeContent sulfurCubeContent(ItemStack item) { return null; }
+    @Override public MobVisibility mobVisibility(io.papermc.paper.registry.set.RegistryKeySet<org.bukkit.entity.EntityType> entities, float range) { return null; }
+    @Override public VillagerFood villagerFood(int food) { return null; }
+    @Override public SignText.Builder signText() { return null; }
 }

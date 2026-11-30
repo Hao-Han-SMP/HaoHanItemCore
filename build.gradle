@@ -9,6 +9,10 @@ version = providers.gradleProperty('projectVersion').orElse('1.0.0').get()
 repositories {
     mavenCentral()
     maven {
+        name = 'purpurmc'
+        url = uri('https://repo.purpurmc.org/snapshots')
+    }
+    maven {
         name = 'papermc'
         url = uri('https://repo.papermc.io/repository/maven-public/')
     }
@@ -19,13 +23,13 @@ repositories {
 }
 
 dependencies {
-    compileOnly("io.papermc.paper:paper-api:${property('paperVersion')}")
+    compileOnly("org.purpurmc.purpur:purpur-api:${property('paperVersion')}")
     compileOnly("com.github.retrooper:packetevents-spigot:2.14.0")
-    testImplementation("io.papermc.paper:paper-api:${property('paperVersion')}")
+    testImplementation("org.purpurmc.purpur:purpur-api:${property('paperVersion')}")
     testImplementation("com.github.retrooper:packetevents-spigot:2.14.0")
     testImplementation("org.junit.jupiter:junit-jupiter:5.10.2")
-    testImplementation("org.mockito:mockito-core:5.11.0")
-    testImplementation("org.mockito:mockito-junit-jupiter:5.11.0")
+    testImplementation("org.mockito:mockito-core:5.18.0")
+    testImplementation("org.mockito:mockito-junit-jupiter:5.18.0")
     testRuntimeOnly("org.junit.platform:junit-platform-launcher")
 }
 
@@ -37,13 +41,13 @@ test {
 
 java {
     toolchain {
-        languageVersion = JavaLanguageVersion.of(21)
+        languageVersion = JavaLanguageVersion.of(25)
     }
 }
 
 tasks.withType(JavaCompile).configureEach {
     options.encoding = 'UTF-8'
-    options.release = 21
+    options.release = 25
 }
 
 processResources {

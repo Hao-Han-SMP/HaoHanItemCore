@@ -33,7 +33,7 @@ public class MockConsumableTypesBridge implements ConsumableTypesBridge {
     }
 
     @Override
-    public ConsumeEffect.TeleportRandomly teleportRandomlyEffect(float diameter) {
+    public ConsumeEffect.TeleportRandomly teleportRandomlyEffect(float diameter, boolean playSound) {
         return null;
     }
 }

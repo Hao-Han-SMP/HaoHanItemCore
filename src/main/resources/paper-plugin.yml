@@ -2,7 +2,7 @@ name: HaoHanItemCore
 version: '${project.version}'
 main: vn.haohan.itemcore.HaoHanItemCorePlugin
 description: Centralized Custom Item and Recipe Management Engine for HaoHan SMP
-api-version: '1.21'
+api-version: '26.3'
 author: HaoHan
 website: https://github.com/Hao-Han-SMP/HaoHanItemCore
 
